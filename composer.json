@@ -1,0 +1,78 @@
+{
+    "name": "ubertech-za/html-to-asciidoc",
+    "version": "0.1.0",
+    "description": "HTML to AsciiDoc converter for PHP, inspired by and architecturally based on The PHP League's html-to-markdown",
+    "type": "library",
+    "keywords": ["html", "asciidoc", "converter", "markdown", "documentation"],
+    "require": {
+        "php": "^8.2"
+    },
+    "suggest": {
+        "illuminate/support": "Required for Laravel integration (^10.0|^11.0)"
+    },
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Uber Technologies cc"
+        }
+    ],
+    "homepage": "https://github.com/ubertech-za/html-to-asciidoc",
+    "support": {
+        "issues": "https://github.com/ubertech-za/html-to-asciidoc/issues",
+        "source": "https://github.com/ubertech-za/html-to-asciidoc"
+    },
+    "funding": [
+        {
+            "type": "other",
+            "url": "https://github.com/ubertech-za"
+        }
+    ],
+    "extra": {
+        "attribution": {
+            "inspired_by": "thephpleague/html-to-markdown",
+            "original_package": "https://github.com/thephpleague/html-to-markdown",
+            "license": "MIT",
+            "note": "This package is architecturally based on The PHP League's html-to-markdown converter, adapted for AsciiDoc output format"
+        },
+        "laravel": {
+            "providers": [
+                "UbertechZa\\HtmlToAsciidoc\\HtmlToAsciiDocServiceProvider"
+            ]
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "UbertechZa\\HtmlToAsciidoc\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "UbertechZa\\HtmlToAsciidoc\\Tests\\": "tests/"
+        }
+    },
+    "require-dev": {
+        "pestphp/pest": "^3.0",
+        "orchestra/testbench": "^9.0",
+        "phpstan/phpstan": "^1.11",
+        "laravel/pint": "^1.0"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "scripts": {
+        "test": "pest",
+        "format": "pint",
+        "analyse": "phpstan analyse"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "UbertechZa\\HtmlToAsciidoc\\HtmlToAsciiDocServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    }
+}
